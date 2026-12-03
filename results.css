@@ -121,6 +121,33 @@
   margin-bottom: 32px;
 }
 
+.cs-hero__update {
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 640px;
+  margin: -12px 0 32px;
+  padding: 16px 20px;
+  border: 1.5px solid rgba(255, 122, 0, 0.5);
+  border-radius: 12px;
+  background: rgba(255, 122, 0, 0.08);
+}
+
+.cs-hero__update-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--orange);
+  margin-bottom: 6px;
+}
+
+.cs-hero__update a {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
 .cs-hero__stats {
   display: flex;
   gap: 12px;
