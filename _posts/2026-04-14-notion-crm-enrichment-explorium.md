@@ -16,6 +16,7 @@ notion_id: "c9ec4eca-8f3f-4753-9358-54d2e639c9a1"
 render_with_liquid: false
 ---
 
+> **December 2026 update:** Explorium shut down on December 2, 2026. The workflow in this post still holds, but its enrichment step needs a new provider. We tested three on the same 100 contacts. Read what we found in [Replacing Explorium: how we picked a new data enrichment provider](https://eldur.studio/resources/replacing-explorium-data-enrichment-provider/).
 
 We replaced 200 hours of LinkedIn research with a 2-hour automation. Here's how.
 
