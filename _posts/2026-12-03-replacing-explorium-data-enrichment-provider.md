@@ -9,7 +9,7 @@ tags:
   - "AI Agents"
   - "Automation"
   - "Strategy"
-image: "/resources/images/blog/replacing-explorium-data-enrichment-provider/img-1.webp"
+image: "/resources/images/blog/replacing-explorium-data-enrichment-provider/img-featured.webp"
 date: "2026-12-03"
 status: "published"
 notion_id: "42b61616-8253-814d-b0bf-dfcae8879158"
