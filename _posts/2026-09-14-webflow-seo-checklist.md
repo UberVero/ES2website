@@ -51,6 +51,8 @@ Use anchor text that tells readers what they will find. For example, our [Scalap
 
 Webflow's [alt text instructions](https://help.webflow.com/hc/en-us/articles/33961330170643-Include-alt-text-on-images) explain these settings. Treat AI-generated descriptions as drafts: someone who understands the page should confirm them.
 
+This check is easy to skip. When we ran it on our own Webflow site, 28 of 66 images had no alt text; [here's what else the audit found](/resources/dogfooding-watchtower-eldur-studio-site/).
+
 ## 3. Check page titles and meta descriptions
 
 **What changes:** A duplicated page keeps the original title, a CMS field is blank, or the offer changes while its search description stays the same.
