@@ -54,7 +54,7 @@ The badge sits on the homepage doing exactly one job: proving we are a real Webf
 **2. Twenty-eight of sixty-six images had no alt text.**
 
 
-Including brand assets uploaded that same week, by me, while building the very page that sells this service. Noted that Webflow flags this automatically, but I’m tuned to ignore it since the alert is minuscule.
+Including brand assets uploaded that same week, by me, while building the very page that sells this service. Noted that Webflow flags this automatically, but I’m tuned to ignore it since the alert is minuscule. Reviewing new images for alt text is the second item in our [weekly Webflow SEO checklist](https://eldur.studio/resources/webflow-seo-checklist/).
 
 
 **3. A template style guide page was public and sitting in our sitemap.**

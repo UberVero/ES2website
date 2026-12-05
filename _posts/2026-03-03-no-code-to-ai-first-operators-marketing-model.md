@@ -33,10 +33,10 @@ I want to name what changed, what did not, and what I think a better operating m
 ## What changed: speed is no longer the differentiator
 
 
-When we started Eldur Studio, "no-code" was the exciting promise. You could build real software without slow, expensive engineering cycles, and visual development tools made it possible for small teams to ship things that previously required a full dev org. It felt like a superpower.
+When we started Eldur Studio, "no-code" was the exciting promise. You could build real software without slow, expensive engineering cycles, and visual development tools made it possible for small teams to ship things that previously required a full dev org. It felt like a superpower. (One thing we built in those years, the [Agency Pro System](https://eldur.studio/resources/webflow-pro-system-side-project/), still runs the studio today.)
 
 
-Five years later, no-code won, but the benefit became background. Large language models pushed this even further, and now "build without devs" is not a differentiator at all. It is the default expectation. The market takes speed and convenience for granted, and the durable edge has moved up the stack.
+Five years later, no-code won, but the benefit became background. Large language models pushed this even further, and now "build without devs" is not a differentiator at all. It is the default expectation. The market takes speed and convenience for granted, and the durable edge has moved up the stack. (For what that now means for no-code specialists, see [the end of no-code freelancing](https://eldur.studio/resources/end-of-no-code-freelancing/).)
 
 
 The advantage now belongs to teams (and individuals) who bring:

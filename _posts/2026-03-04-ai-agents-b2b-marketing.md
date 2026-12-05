@@ -48,6 +48,9 @@ Underneath, every one of them is the same three parts — a brain, memory, and t
 **Lead research and qualification.** Instead of a rep spending 20 minutes researching a company before a call, an agent does it in 30 seconds: pulls LinkedIn data, recent news, tech stack signals, and writes a briefing doc. We get hire quite often to help companies set up an agent in the platform of their choice; see[ ](https://eldur.studio/resources/notion-crm-enrichment-explorium/)[**we enriched 400+ VC contacts in 2.2 hours using Explorium + Notion + Pipedream, with a 95% match rate for major firms**](https://eldur.studio/resources/notion-crm-enrichment-explorium/)**.** 
 
 
+_December 2026 update: Explorium has since shut down. Here's_ [_how we picked a replacement enrichment provider_](https://eldur.studio/resources/replacing-explorium-data-enrichment-provider/)_._
+
+
 **Content repurposing.** You publish a long-form post. An agent converts it into a LinkedIn thread, a short email, and a summary card — while you're doing something else. We have a wonderful Notion Agent that does that (template coming soon!)
 
 

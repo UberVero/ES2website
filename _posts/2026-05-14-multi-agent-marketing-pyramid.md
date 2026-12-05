@@ -22,7 +22,7 @@ render_with_liquid: false
 ## Marketing work is now cheap, but coordination is still expensive
 
 
-At Eldur Studio, we’re trying to prove that one person can run the entire marketing function — if the system does the coordination.
+At Eldur Studio, we’re trying to prove that one person can run the entire marketing function — if the system does the coordination. That's what [the rise of AI-first marketers](https://eldur.studio/resources/rise-of-ai-first-marketers/) looks like in practice.
 
 
 Writing a blog post is cheaper than ever. What’s still expensive is the glue work: briefs, edits, publishing, distribution, reporting, and keeping the backlog honest.
@@ -40,7 +40,7 @@ I talk to people about “one person marketing team” and they have in mind thi
 It’s not one - it’s a pyramid:
 
 - **Orchestrator (top):** decides what gets shipped next and routes work
-- **Specialists (base):** each does one narrow thing well
+- **Specialists (base):** each does one narrow thing well (see [the core anatomy of an AI agent](https://eldur.studio/resources/core-anatomy-of-an-ai-agent/) for what each one is made of)
 
 ## The core roles in the pyramid - Blog content example
 

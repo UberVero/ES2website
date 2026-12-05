@@ -104,7 +104,7 @@ We know by now AI needs context. If the instruction is "write lifecycle copy," t
 If the instruction is "turn this approved campaign brief into three email variants using our lifecycle template, source notes, ICP language, and voice guidelines," the team has something it can review.
 
 
-That is the difference between playing with AI and delegating work to an AI agent.
+That is the difference between playing with AI and delegating work to an AI agent. (If you're new to what makes something an agent, start with [the core anatomy of an AI agent](https://eldur.studio/resources/core-anatomy-of-an-ai-agent/).)
 
 
 For a practical model of how those agents fit into a marketing system, see [The Multi-Agent Marketing Pyramid: Orchestrator + Specialists](https://eldur.studio/resources/multi-agent-marketing-pyramid/).
@@ -188,7 +188,7 @@ Then picks one workflow and rebuild it:
 That is where the “AI-first”marketer becomes valuable. Not because they use the newest model/skill/tool, but because they can make the work more repeatable, measurable, and durable.
 
 
-The job title may still say Growth Marketing Manager. The job is very different now.
+The job title may still say Growth Marketing Manager. The job is very different now. For no-code freelancers the shift is even sharper: see [the end of no-code freelancing](https://eldur.studio/resources/end-of-no-code-freelancing/).
 
 
 _— Veronica_

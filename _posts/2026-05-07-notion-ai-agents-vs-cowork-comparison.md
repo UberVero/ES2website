@@ -66,7 +66,7 @@ If you strip away the hype, you’re deciding between two patterns:
 - Usually has better engineering affordances (logs, retries, versioning)
 - Often cheaper if you already pay a flat model subscription
 
-We built a four-agent Notion enrichment workflow on exactly this scheduled-runner pattern — [200 hours of LinkedIn research replaced with a 2-hour agent](https://eldur.studio/resources/notion-crm-enrichment-explorium/).
+We built a four-agent Notion enrichment workflow on exactly this scheduled-runner pattern — [200 hours of LinkedIn research replaced with a 2-hour agent](https://eldur.studio/resources/notion-crm-enrichment-explorium/). (Explorium has since shut down; [here's what we switched to](https://eldur.studio/resources/replacing-explorium-data-enrichment-provider/).)
 
 
 During beta I built the same “skills + prompt” as both:
