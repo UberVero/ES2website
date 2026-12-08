@@ -11,11 +11,11 @@
     "test:release": "playwright test --config playwright.release.config.js"
   },
   "dependencies": {
-    "@notionhq/client": "^5.26.0",
-    "notion-to-md": "^3.1.1",
-    "sharp": "^0.35.5"
+    "@notionhq/client": "^5.32.0",
+    "notion-to-md": "^3.1.10",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0"
+    "@playwright/test": "^1.65.1"
   }
 }
