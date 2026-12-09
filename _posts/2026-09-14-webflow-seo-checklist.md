@@ -8,6 +8,7 @@ category: "Webflow/No-Code"
 tags:
   - "Webflow/No-Code"
   - "SEO"
+image: "/resources/images/blog/webflow-seo-checklist/img-featured.webp"
 date: "2026-09-14"
 status: "published"
 render_with_liquid: false
