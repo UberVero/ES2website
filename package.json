@@ -11,7 +11,7 @@
     "test:release": "playwright test --config playwright.release.config.js"
   },
   "dependencies": {
-    "@notionhq/client": "^5.32.0",
+    "@notionhq/client": "^5.34.0",
     "notion-to-md": "^3.1.10",
     "sharp": "^0.35.6"
   },
