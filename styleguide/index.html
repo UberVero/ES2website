@@ -106,6 +106,7 @@ sitemap: false
     <a href="#agent">Agent Cards</a>
     <a href="#buy">Buyable Agent</a>
     <a href="#quote">Testimonial</a>
+    <a href="#carousel">Carousel</a>
     <a href="#about">About</a>
     <a href="#packages">Packages</a>
     <a href="#bits">Chips · Highlight</a>
@@ -491,6 +492,65 @@ EldurInstallAgent.setState(el, <span class="k">'done'</span>);       <span class
     <p class="sg-note"><strong>Note the two quotes above are different lengths but the names still line up.</strong> <code>.quote__by</code> uses <code>margin-top: auto</code>, so the attribution is pinned to the bottom of the card whatever the quote does. Use <code>&lt;figure&gt;</code> / <code>&lt;figcaption&gt;</code>, not a bare <code>div</code>: it is the correct pairing for a quote and its source, and screen readers announce the attribution with the quote.</p>
   </section>
 
+  <!-- ============ CAROUSEL ============ -->
+  <section class="sg-sec" id="carousel">
+    <p class="sg-kicker">10b — Resource carousel</p>
+    <h2 class="sg-h2">Carousel + cover card <span style="font-size:14px; color:var(--orange); font-weight:700; letter-spacing:.06em; text-transform:uppercase; vertical-align:middle;">· new</span></h2>
+    <p class="sg-lead">Homepage “Latest resources”. <code class="sg-code">.carousel__track</code> is a native horizontal scroll with snap (three per view, two below 900px, one plus a peek below 640px). <code class="sg-code">.carousel__btn</code> chevrons sit on the card edges and page by one view; <code class="sg-code">assets/carousel.js</code> hides whichever one has nowhere to go. <code class="sg-code">.card--cover</code> adds a 16:9 image to <code class="sg-code">.card--link</code>.</p>
+    <div class="sg-stage sg-stage--light">
+      <div class="carousel">
+        <button type="button" class="carousel__btn carousel__btn--prev" data-carousel-prev aria-label="Previous" aria-controls="sg-carousel-track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="carousel__btn carousel__btn--next" data-carousel-next aria-label="Next" aria-controls="sg-carousel-track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+        <div class="carousel__track" id="sg-carousel-track" tabindex="0" aria-label="Example resources">
+          <a href="#carousel" class="card card--outline card--link card--cover">
+            <div class="card__cover"><img src="/resources/images/blog/webflow-vs-framer/img-1.webp" alt="" loading="lazy"></div>
+            <div class="card__body">
+              <p class="card__eyebrow">Guides</p>
+              <h3 class="card__title">Webflow vs. Framer for B2B marketing sites</h3>
+              <p class="card__excerpt">One-line description from the post’s front matter.</p>
+            </div>
+            <div class="card__footer"><span class="card__date">Dec 8, 2026</span><span class="card__readmore">Read more →</span></div>
+          </a>
+          <a href="#carousel" class="card card--outline card--link card--cover">
+            <div class="card__cover"><img src="/resources/images/blog/replacing-explorium-data-enrichment-provider/img-featured.webp" alt="" loading="lazy"></div>
+            <div class="card__body">
+              <p class="card__eyebrow">AI &amp; Automation</p>
+              <h3 class="card__title">Replacing Explorium: how we picked a new data enrichment provider</h3>
+              <p class="card__excerpt">One-line description from the post’s front matter.</p>
+            </div>
+            <div class="card__footer"><span class="card__date">Dec 3, 2026</span><span class="card__readmore">Read more →</span></div>
+          </a>
+          <a href="#carousel" class="card card--outline card--link card--cover">
+            <div class="card__cover"><img src="/resources/images/blog/end-of-no-code-freelancing/img-1.webp" alt="" loading="lazy"></div>
+            <div class="card__body">
+              <p class="card__eyebrow">AI &amp; Automation</p>
+              <h3 class="card__title">The end of no-code freelancing</h3>
+              <p class="card__excerpt">One-line description from the post’s front matter.</p>
+            </div>
+            <div class="card__footer"><span class="card__date">Dec 2, 2026</span><span class="card__readmore">Read more →</span></div>
+          </a>
+          <a href="#carousel" class="card card--outline card--link card--cover">
+            <div class="card__cover"><img src="/resources/images/blog/webflow-mcp-2-data-designer-api/img-1.webp" alt="" loading="lazy"></div>
+            <div class="card__body">
+              <p class="card__eyebrow">AI &amp; Automation</p>
+              <h3 class="card__title">Webflow MCP 2.0: game changing release</h3>
+              <p class="card__excerpt">One-line description from the post’s front matter.</p>
+            </div>
+            <div class="card__footer"><span class="card__date">Aug 18, 2026</span><span class="card__readmore">Read more →</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="sg-pre">&lt;div class=<span class="k">"carousel"</span>&gt;
+  &lt;button class=<span class="k">"carousel__btn carousel__btn--prev"</span> data-carousel-prev aria-controls=<span class="k">"track-id"</span>&gt;…&lt;/button&gt;
+  &lt;button class=<span class="k">"carousel__btn carousel__btn--next"</span> data-carousel-next aria-controls=<span class="k">"track-id"</span>&gt;…&lt;/button&gt;
+  &lt;div class=<span class="k">"carousel__track"</span> id=<span class="k">"track-id"</span> tabindex=<span class="k">"0"</span>&gt;
+    &lt;a class=<span class="k">"card card--outline card--link card--cover"</span>&gt;…&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</div>
+    <p class="sg-note"><strong>Chevrons are hidden on phones.</strong> Swiping is the native control there, and the peeking next card shows there is more. Keep the section header to one text link (“All resources →”) so it doesn’t compete with the chevrons.</p>
+  </section>
+
   <!-- ============ ABOUT ============ -->
   <section class="sg-sec" id="about">
     <p class="sg-kicker">About</p>
@@ -587,6 +647,7 @@ EldurInstallAgent.setState(el, <span class="k">'done'</span>);       <span class
 </div>
 
 <script src="/assets/install-agent.js"></script>
+<script src="/assets/carousel.js" defer></script>
 <script>
   // ---- color swatches ----
   var COLORS = [
