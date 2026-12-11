@@ -134,10 +134,13 @@ Webflow can [generate a sitemap automatically](https://help.webflow.com/hc/en-us
 A manual checklist works if someone owns it and repeats it. Automation helps with repeated detection, collecting affected URLs, and preparing changes. Decisions such as replacing a deleted page or describing a product screenshot still need context.
 
 
-With **Watchtower**, our Webflow maintenance agent checks the site weekly and prepares fixes on staging for your approval. Its published scope includes broken links and empty alt text. The wider checklist above also includes checks that may require manual review; it is not a promise that every SEO issue can be fixed automatically.
+With [**Watchtower**](https://webflow.eldur.studio/), our Webflow maintenance agent checks the site weekly and prepares fixes on staging for your approval. Its published scope includes broken links and empty alt text. The wider checklist above also includes checks that may require manual review; it is not a promise that every SEO issue can be fixed automatically.
 
 
 The workflow is straightforward: inspect, propose, review on staging, approve, publish, and verify. If you want to understand the tools behind this approach, see our articles on [Webflow MCP 2.0](https://eldur.studio/resources/webflow-mcp-2-data-designer-api/) and [building with Claude and the Webflow Designer MCP](https://eldur.studio/resources/claude-webflow-dev-webflow-designer-mcp/).
+
+
+![seo-post-img-featured.png](/resources/images/blog/webflow-seo-checklist/img-1.webp)
 
 
 ## FAQ
