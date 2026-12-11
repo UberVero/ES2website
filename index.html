@@ -14,6 +14,7 @@ layout: null
   <script src="/assets/analytics.js" defer></script>
   <script src="assets/tab-attention.js" defer></script>
   <script src="assets/install-agent.js" defer></script>
+  <script src="assets/carousel.js" defer></script>
   <link rel="canonical" href="https://eldur.studio/">
   <meta property="og:site_name" content="Eldur Studio">
   <meta property="og:type" content="website">
@@ -309,6 +310,42 @@ layout: null
     </div>
   </section>
 
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">What clients say</h2>
+          <p class="section__lead">Teams we’ve built websites, agents and automations for.</p>
+        </div>
+        <a href="/results/#testimonials" class="section__more">More from clients →</a>
+      </div>
+      <div class="cards cards--3">
+        <figure class="card card--outline quote">
+          <blockquote class="quote__text">“Eldur Studio helped us stretch Webflow’s limits and has proven to be a fast and trustworthy partner. The quality of the work has been consistently great, the team is collaborative and has often helped us take our idea to the next level.”</blockquote>
+          <figcaption class="quote__by">
+            <span class="quote__name">Mirco Mattevi</span>
+            <span class="quote__role">CPO, Scalapay</span>
+          </figcaption>
+        </figure>
+        <figure class="card card--outline quote">
+          <blockquote class="quote__text">“The most compelling things to consider about Eldur Studio are the background in business and the ability to handle it all (design, feedback, development, etc.) in a very direct, prompt, and dare I say ‘cost reasonable manner.’”</blockquote>
+          <figcaption class="quote__by">
+            <span class="quote__name">Ryan Burke</span>
+            <span class="quote__role">COO, Tobin Scientific</span>
+          </figcaption>
+        </figure>
+        <figure class="card card--outline quote">
+          <blockquote class="quote__text">“We had a tight timeline and Eldur Studio helped us find the best solution and launch on time, without sacrificing results.”</blockquote>
+          <figcaption class="quote__by">
+            <span class="quote__name">Jay Crystal</span>
+            <span class="quote__role">CEO, Configure 8</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- HOW WE WORK -->
   <section class="section section--light" id="process">
     <div class="container">
@@ -446,6 +483,41 @@ layout: null
     </div>
   </section>
 
+  <!-- LATEST RESOURCES -->
+  {% if site.posts.size > 0 %}
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title">Latest resources</h2>
+          <p class="section__lead">What we’ve learned from building and running marketing agents.</p>
+        </div>
+        <a href="/resources/" class="section__more">All resources →</a>
+      </div>
+      <div class="carousel">
+        <button type="button" class="carousel__btn carousel__btn--prev" data-carousel-prev aria-label="Previous resources" aria-controls="resources-track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="carousel__btn carousel__btn--next" data-carousel-next aria-label="Next resources" aria-controls="resources-track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+      <div class="carousel__track" id="resources-track" tabindex="0" aria-label="Latest resources">
+        {% for post in site.posts limit:6 %}
+        <a href="{{ post.url }}" class="card card--outline card--link card--cover">
+          <div class="card__cover">{% if post.image %}<img src="{{ post.image }}" alt="" loading="lazy">{% endif %}</div>
+          <div class="card__body">
+            {% if post.category %}<p class="card__eyebrow">{{ post.category }}</p>{% endif %}
+            <h3 class="card__title">{{ post.title }}</h3>
+            {% if post.description %}<p class="card__excerpt">{{ post.description }}</p>{% endif %}
+          </div>
+          <div class="card__footer">
+            <span class="card__date">{{ post.date | date: "%b %-d, %Y" }}</span>
+            <span class="card__readmore">Read more →</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
   <!-- CTA -->
   <section class="section section--purple" id="cta">
     <div class="container container--center">
@@ -523,30 +595,6 @@ layout: null
       </div>
     </div>
   </section>
-
-  <!-- LATEST RESOURCES -->
-  {% if site.posts.size > 0 %}
-  <section class="section section--light" id="resources">
-    <div class="container container--mid">
-      <h2 class="section__title">Latest resources</h2>
-      <p class="section__lead">What we’ve learned from building and running marketing agents.</p>
-      <div class="cards cards--3">
-        {% for post in site.posts limit:3 %}
-        <a href="{{ post.url }}" class="card card--outline card--link">
-          <div class="card__body">
-            {% if post.category %}<p class="card__eyebrow">{{ post.category }}</p>{% endif %}
-            <h3 class="card__title">{{ post.title }}</h3>
-            {% if post.description %}<p class="card__excerpt">{{ post.description }}</p>{% endif %}
-          </div>
-          <div class="card__footer">
-            <span class="card__readmore">Read more →</span>
-          </div>
-        </a>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
-  {% endif %}
 
   <!-- FOOTER -->
   <footer class="footer">
