@@ -16,7 +16,7 @@ Watchtower is an agent-assisted maintenance and change-request service for Webfl
 
 **Free audits.** A free audit only inspects the public pages of your website. It does not require access to your Webflow account and does not change your site. We keep the audit report, the scan files behind it, and the email we send you.
 
-**Subscribers.** If you subscribe, you give Eldur Studio guest or connector access to the Webflow site you want maintained. We use that access to scan the site each week, prepare fixes on your staging site, and complete the change requests you send. Nothing is published to your live site without your approval. We keep scan results, reports, change requests, approvals, and related correspondence to deliver and document the service.
+**Subscribers.** If you subscribe, you give Eldur Studio guest or connector access to the Webflow site you want maintained. We use that access to scan the site each week, prepare fixes on your staging site, and complete the change requests you send. Nothing is published to your live site without your approval. Change requests are sent by email to [watchtower@eldur.studio](mailto:watchtower@eldur.studio). We keep scan results, reports, change requests, approvals, and related correspondence to deliver and document the service.
 
 **AI processing.** To do this work, site content, scan results, and your requests are processed by the AI providers and tools we use to operate Watchtower. We use this information only to deliver and improve Watchtower, and we do not sell it.
 
@@ -60,6 +60,6 @@ You may ask to access, correct, or delete personal information you sent directly
 
 ## Contact
 
-Questions or privacy requests can be sent to [info@eldur.studio](mailto:info@eldur.studio).
+Questions or privacy requests can be sent to [info@eldur.studio](mailto:info@eldur.studio). For Watchtower, you can also email [watchtower@eldur.studio](mailto:watchtower@eldur.studio).
 
 We may update this policy as our products or applicable requirements change. The effective date above identifies the current version.

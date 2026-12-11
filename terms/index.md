@@ -20,7 +20,7 @@ A free audit reviews the public pages of a website. It does not change the site 
 
 ### Subscriptions and billing
 
-Watchtower is billed monthly in advance through Stripe at the price shown when you subscribe. Your subscription renews each month until you cancel. You can cancel at any time by emailing [info@eldur.studio](mailto:info@eldur.studio); cancellation takes effect at the end of the current billing period, and fees already paid are not refunded except where required by law. We will give you notice before any price change takes effect.
+Watchtower is billed monthly in advance through Stripe at the price shown when you subscribe. Your subscription renews each month until you cancel. You can cancel at any time by emailing [watchtower@eldur.studio](mailto:watchtower@eldur.studio); cancellation takes effect at the end of the current billing period, and fees already paid are not refunded except where required by law. We will give you notice before any price change takes effect.
 
 ### Access you grant
 
@@ -68,7 +68,7 @@ To the fullest extent permitted by law, Eldur Studio LLC will not be liable for 
 
 These terms are governed by the laws of the State of Delaware, without regard to its conflict-of-law rules.
 
-If a dispute arises, please contact [info@eldur.studio](mailto:info@eldur.studio) first so we can try to resolve it informally. If it is not resolved within 30 days, either party may start mediation administered by the American Arbitration Association (AAA). If mediation does not resolve the dispute, it will be settled by binding arbitration administered by the AAA under its applicable rules, before a single arbitrator. Judgment on the award may be entered in any court with jurisdiction.
+If a dispute arises, please contact [info@eldur.studio](mailto:info@eldur.studio) (or [watchtower@eldur.studio](mailto:watchtower@eldur.studio) for Watchtower) first so we can try to resolve it informally. If it is not resolved within 30 days, either party may start mediation administered by the American Arbitration Association (AAA). If mediation does not resolve the dispute, it will be settled by binding arbitration administered by the AAA under its applicable rules, before a single arbitrator. Judgment on the award may be entered in any court with jurisdiction.
 
 Disputes will be resolved only on an individual basis. Neither party may bring or take part in a class, collective, or representative action against the other. Either party may still bring an individual claim in small claims court, or seek urgent injunctive relief in court to protect intellectual property or confidential information.
 
@@ -78,4 +78,4 @@ We may update, suspend, or discontinue Watchtower or the plugin and may update t
 
 ## Contact
 
-Questions about these terms can be sent to [info@eldur.studio](mailto:info@eldur.studio).
+Questions about these terms can be sent to [info@eldur.studio](mailto:info@eldur.studio). For Watchtower questions, change requests, or cancellation, email [watchtower@eldur.studio](mailto:watchtower@eldur.studio).
