@@ -64,6 +64,14 @@ Watchtower, the plugin, and related materials are provided “as is” and “as
 
 To the fullest extent permitted by law, Eldur Studio LLC will not be liable for indirect, incidental, special, consequential, or punitive damages, loss of profits, data, goodwill, or business opportunity arising from use of Watchtower, the plugin, or related materials. Eldur Studio's total liability for claims relating to them will not exceed the amount you paid Eldur Studio for the service or plugin involved during the twelve months before the claim.
 
+## Governing law and disputes
+
+These terms are governed by the laws of the State of Delaware, without regard to its conflict-of-law rules.
+
+If a dispute arises, please contact [info@eldur.studio](mailto:info@eldur.studio) first so we can try to resolve it informally. If it is not resolved within 30 days, either party may start mediation administered by the American Arbitration Association (AAA). If mediation does not resolve the dispute, it will be settled by binding arbitration administered by the AAA under its applicable rules, before a single arbitrator. Judgment on the award may be entered in any court with jurisdiction.
+
+Disputes will be resolved only on an individual basis. Neither party may bring or take part in a class, collective, or representative action against the other. Either party may still bring an individual claim in small claims court, or seek urgent injunctive relief in court to protect intellectual property or confidential information.
+
 ## Changes and termination
 
 We may update, suspend, or discontinue Watchtower or the plugin and may update these terms. The effective date above identifies the current version. You may cancel Watchtower as described above, and you may stop using and uninstall the plugin at any time. We may end a Watchtower subscription with notice, and will refund any prepaid period we do not deliver. Rights and obligations that by their nature should survive termination will survive.
