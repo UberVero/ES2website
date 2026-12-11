@@ -143,9 +143,9 @@ test('product facts and links remain available without JavaScript', async ({ bro
   const page = await context.newPage();
   try {
     await page.goto(baseURL, { waitUntil: 'networkidle' });
-    await expect(page.locator('#watchtower')).toContainText('Watchtower checks your Webflow site each week');
+    await expect(page.locator('#watchtower')).toContainText('Watchtower scans your site weekly');
     await expect(page.locator('#watchtower')).toContainText('$299');
-    await expect(page.locator('#watchtower')).toContainText('two change requests');
+    await expect(page.locator('#watchtower')).toContainText('two custom requests');
     await expect(page.locator('#watchtower')).toContainText('B2B Messaging Workshop');
     await expect(page.locator('#watchtower .card--try')).toContainText('$0');
     await expect(page.locator('#about')).toContainText('Veronica Picciafuoco');
