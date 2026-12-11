@@ -312,6 +312,18 @@ img, svg {
   background: rgba(255, 255, 255, 0.08);
 }
 
+/* Secondary on light — pairs with a primary CTA on white cards */
+.btn--outline-dark {
+  background: transparent;
+  color: var(--black);
+  border-color: rgba(0, 0, 0, 0.22);
+}
+.btn--outline-dark:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+  background: var(--orange-dim);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .btn, .btn__ico { transition: background 0.18s ease, border-color 0.18s ease; }
   .btn:not(.btn--nav):hover { transform: none; }
@@ -1343,6 +1355,14 @@ img, svg {
   color: var(--black);
 }
 
+/* Primary .ia2 plus a secondary .btn, side by side until they stack. */
+.buy__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
 .buy__price-unit {
   font-size: 15px;
   font-weight: 600;
@@ -1469,6 +1489,8 @@ img, svg {
   /* .ia2 is nowrap by design — trim its box so it fits a 375px phone. */
   .card--buy .ia2,
   .card--try .ia2 { min-width: 0; padding: 15px 20px; }
+  .buy__ctas { flex-direction: column; align-items: stretch; }
+  .buy__ctas .btn { justify-content: center; }
 }
 
 /* ============================================

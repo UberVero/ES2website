@@ -98,7 +98,8 @@ test('product, booking, email, and social actions retain destinations and single
     expect(new URL(popup.url()).href).toBe(new URL(destination).href);
     await popup.close();
   }
-  await externalClick(page.locator('#watchtower .card--buy a[data-install-agent]'), 'https://webflow.eldur.studio');
+  await externalClick(page.locator('#watchtower .card--buy a[data-install-agent]'), 'https://webflow.eldur.studio/subscribe');
+  await externalClick(page.locator('#watchtower .card--buy .btn--outline-dark'), 'https://webflow.eldur.studio/#audit-form');
   await externalClick(page.locator('#watchtower .card--try a[data-install-agent]'), 'https://chatgpt.com/plugins/plugins_6a8f237c51488191a3bb6c3accefc4b5');
   await externalClick(page.locator('.hero .btn--primary'), 'https://booking.akiflow.com/veronica-es-new');
   await externalClick(page.locator('#about a').filter({ hasText: 'LinkedIn' }), 'https://www.linkedin.com/in/veronicapicciafuoco');
@@ -111,10 +112,11 @@ test('product, booking, email, and social actions retain destinations and single
   }, { capture: true, once: true }));
   await email.click();
   const events = await page.evaluate(() => window.__releaseEvents);
-  expect(events).toHaveLength(5);
+  expect(events).toHaveLength(6);
   expect(events).toEqual(expect.arrayContaining([
     { name: 'self-serve-agents-viewed' },
-    { name: 'watchtower-install', options: { _value: 100 } },
+    { name: 'watchtower-subscribe', options: { _value: 100 } },
+    { name: 'watchtower-audit' },
     { name: 'b2b-messaging-workshop-install' },
     { name: 'schedule-call' },
     { name: 'email-contact-click' },
@@ -147,7 +149,8 @@ test('product facts and links remain available without JavaScript', async ({ bro
     await expect(page.locator('#watchtower')).toContainText('B2B Messaging Workshop');
     await expect(page.locator('#watchtower .card--try')).toContainText('$0');
     await expect(page.locator('#about')).toContainText('Veronica Picciafuoco');
-    await expect(page.locator('#watchtower .card--buy a')).toHaveAttribute('href', 'https://webflow.eldur.studio');
+    await expect(page.locator('#watchtower .card--buy a[data-install-agent]')).toHaveAttribute('href', 'https://webflow.eldur.studio/subscribe');
+    await expect(page.locator('#watchtower .card--buy .btn--outline-dark')).toHaveAttribute('href', 'https://webflow.eldur.studio/#audit-form');
     await expect(page.locator('#watchtower .card--try a')).toHaveAttribute('href', 'https://chatgpt.com/plugins/plugins_6a8f237c51488191a3bb6c3accefc4b5');
   } finally {
     await context.close();
