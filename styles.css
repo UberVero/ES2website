@@ -1491,6 +1491,9 @@ img, svg {
   .card--try .ia2 { min-width: 0; padding: 15px 20px; }
   .buy__ctas { flex-direction: column; align-items: stretch; }
   .buy__ctas .btn { justify-content: center; }
+  /* "Subscribe to Watchtower" is longer than the old label: let it wrap
+     on the narrowest phones instead of widening the page. */
+  .buy__ctas .ia2 { white-space: normal; }
 }
 
 /* ============================================
