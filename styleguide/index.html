@@ -228,6 +228,16 @@ sitemap: false
     </div>
 
     <div class="sg-block">
+      <span class="sg-label">Variants — on light</span>
+      <div class="sg-stage">
+        <div class="sg-row">
+          <a class="btn btn--primary" href="javascript:void(0)">Primary</a>
+          <a class="btn btn--outline-dark" href="javascript:void(0)">Start with a free audit</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sg-block">
       <span class="sg-label">Nav button (compact)</span>
       <div class="sg-stage sg-stage--dark">
         <div class="sg-row"><a class="btn btn--nav" href="javascript:void(0)">Book a call</a></div>
@@ -241,6 +251,7 @@ sitemap: false
         <tr><td><code>.btn--gradient</code></td><td>Loud moments — flame orange→red <em>(new)</em></td></tr>
         <tr><td><code>.btn--ghost</code></td><td>Secondary on dark (e.g. “View packages”)</td></tr>
         <tr><td><code>.btn--outline-white</code></td><td>Tertiary on dark</td></tr>
+        <tr><td><code>.btn--outline-dark</code></td><td>Secondary on light (e.g. “Start with a free audit” beside Subscribe)</td></tr>
         <tr><td><code>.btn--white</code></td><td>On orange / CTA blocks</td></tr>
         <tr><td><code>.btn--nav</code></td><td>Compact nav CTA (keeps small size)</td></tr>
       </tbody>
@@ -376,13 +387,16 @@ EldurInstallAgent.setState(el, <span class="k">'done'</span>);       <span class
         </div>
         <div class="buy__aside">
           <div class="buy__price">$299<span class="buy__price-unit">/month</span></div>
-          <a class="ia2 ia2--dark" href="https://webflow.eldur.studio" target="_blank" rel="noopener"
-             data-install-agent data-href
-             data-label="Install Watchtower" data-sublabel="Start with a free audit">
-            <span class="ia2-fill"></span>
-            <span class="ia2-bot"></span>
-            <span class="ia2-label"><span class="ia2-main">Install Watchtower</span><span class="ia2-sub">Start with a free audit</span></span>
-          </a>
+          <div class="buy__ctas">
+            <a class="ia2 ia2--dark" href="https://webflow.eldur.studio/subscribe" target="_blank" rel="noopener"
+               data-install-agent data-href
+               data-label="Subscribe to Watchtower" data-sublabel="Cancel anytime">
+              <span class="ia2-fill"></span>
+              <span class="ia2-bot"></span>
+              <span class="ia2-label"><span class="ia2-main">Subscribe to Watchtower</span><span class="ia2-sub">Cancel anytime</span></span>
+            </a>
+            <a class="btn btn--outline-dark" href="https://webflow.eldur.studio/#audit-form" target="_blank" rel="noopener">Start with a free audit</a>
+          </div>
         </div>
       </div>
 
