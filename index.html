@@ -15,6 +15,7 @@ layout: null
   <script src="assets/tab-attention.js" defer></script>
   <script src="assets/install-agent.js" defer></script>
   <script src="assets/carousel.js" defer></script>
+  <script src="/assets/newsletter.js" defer></script>
   <link rel="canonical" href="https://eldur.studio/">
   <meta property="og:site_name" content="Eldur Studio">
   <meta property="og:type" content="website">
@@ -142,7 +143,7 @@ layout: null
             </a>
           </div>
         </details>
-        <a href="https://booking.akiflow.com/veronica-es-new" class="btn btn--nav" target="_blank" rel="noopener">Schedule a call</a>
+        <a href="#newsletter" class="btn btn--nav">Stay in the loop</a>
       </div>
     </div>
   </nav>
@@ -153,10 +154,13 @@ layout: null
       <div class="hero__content">
         <h1 class="hero__headline">Build the one&#8209;person<br>marketing team</h1>
         <p class="hero__sub">Easy-to-implement agents that embed in your team and take recurring tasks off your plate.</p>
-        <div class="hero__actions">
-          <a href="https://booking.akiflow.com/veronica-es-new" class="btn btn--primary" target="_blank" rel="noopener">Schedule a call</a>
-          <a href="#watchtower" class="btn btn--ghost">Explore agents</a>
-        </div>
+        <form class="nl-form" action="#" method="post" data-newsletter data-source="home-hero" novalidate>
+          <label class="sr-only" for="hero-email">Email address</label>
+          <input class="nl-form__input" id="hero-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Stay in the loop</button>
+          <p class="nl-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="nl-note">Get notified of new agents and articles. No spam, unsubscribe anytime.</p>
       </div>
       <div class="hero__visual" aria-hidden="true">
         <div class="org-compare">
@@ -519,13 +523,17 @@ layout: null
   {% endif %}
 
   <!-- CTA -->
-  <section class="section section--purple" id="cta">
+  <section class="section section--purple" id="newsletter">
     <div class="container container--center">
-      <h2 class="section__title section__title--light">What would you take off your team’s plate?</h2>
-
-      <div class="cta__actions">
-        <a href="https://booking.akiflow.com/veronica-es-new" class="btn btn--white" target="_blank" rel="noopener">Schedule a call</a>
-        <a href="https://eldur.studio/resources/no-code-to-ai-first-operators-marketing-model/" class="btn btn--outline-white" target="_blank" rel="noopener">Learn more</a>
+      <h2 class="section__title section__title--light">Stay in the loop</h2>
+      <p class="section__lead section__lead--muted nl-lead">Get notified of new agents and articles.</p>
+      <div class="nl-center">
+        <form class="nl-form" action="#" method="post" data-newsletter data-source="home-footer" novalidate>
+          <label class="sr-only" for="cta-email">Email address</label>
+          <input class="nl-form__input" id="cta-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Stay in the loop</button>
+          <p class="nl-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </section>
@@ -615,7 +623,7 @@ layout: null
         <a href="/support/">Support</a>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://booking.akiflow.com/veronica-es-new" target="_blank" rel="noopener">Schedule a call</a>
+        <a href="#newsletter">Newsletter</a>
         <a href="https://www.eldur.studio" target="_blank" rel="noopener">eldur.studio</a>
         <a href="mailto:info@eldur.studio" class="footer__contact">
           <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">

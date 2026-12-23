@@ -112,6 +112,7 @@ sitemap: false
     <a href="#bits">Chips · Highlight</a>
     <a href="#timeline">Timeline</a>
     <a href="#faq">FAQ</a>
+    <a href="#newsletter-form">Newsletter</a>
   </nav>
 
   <!-- ============ BRAND ============ -->
@@ -658,10 +659,35 @@ EldurInstallAgent.setState(el, <span class="k">'done'</span>);       <span class
     </div>
   </section>
 
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="sg-sec" id="newsletter-form">
+    <p class="sg-kicker">15 — Newsletter</p>
+    <h2 class="sg-h2">Newsletter signup <span style="font-size:14px; color:var(--orange); font-weight:700; letter-spacing:.06em; text-transform:uppercase; vertical-align:middle;">· new</span></h2>
+    <p class="sg-lead"><code class="sg-code">.nl-form</code> is an email field plus <code class="sg-code">.btn--primary</code>, dark by default; add <code class="sg-code">.nl-form--light</code> on gray or white. <code class="sg-code">form[data-newsletter]</code> posts to Loops via <code class="sg-code">/assets/newsletter.js</code>, which fills <code class="sg-code">.nl-status</code>. The field and button stack on phones.</p>
+    <div class="sg-stage sg-stage--dark">
+      <form class="nl-form" action="#" method="post" data-newsletter data-source="styleguide" novalidate>
+        <label class="sr-only" for="sg-dark-email">Email address</label>
+        <input class="nl-form__input" id="sg-dark-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+        <button class="btn btn--primary" type="submit">Stay in the loop</button>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="sg-stage sg-stage--light" style="margin-top:16px">
+      <form class="nl-form nl-form--light" action="#" method="post" data-newsletter data-source="styleguide" novalidate>
+        <label class="sr-only" for="sg-light-email">Email address</label>
+        <input class="nl-form__input" id="sg-light-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+        <button class="btn btn--primary" type="submit">Stay in the loop</button>
+        <p class="nl-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+
 </div>
 
 <script src="/assets/install-agent.js"></script>
 <script src="/assets/carousel.js" defer></script>
+<script src="/assets/newsletter.js" defer></script>
 <script>
   // ---- color swatches ----
   var COLORS = [
