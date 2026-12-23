@@ -31,6 +31,7 @@ permalink: /resources/
   <script src="https://cdn.usefathom.com/script.js" data-site="FYROQRHW" defer></script>
   <script src="/assets/analytics.js" defer></script>
   <script src="/assets/tab-attention.js" defer></script>
+  <script src="/assets/newsletter.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -77,7 +78,7 @@ permalink: /resources/
             </a>
           </div>
         </details>
-        <a href="https://booking.akiflow.com/veronica-es-new" class="btn btn--nav" target="_blank" rel="noopener">Schedule a call</a>
+        <a href="#newsletter" class="btn btn--nav">Stay in the loop</a>
       </div>
     </div>
   </nav>
@@ -124,6 +125,22 @@ permalink: /resources/
     </div>
   </main>
 
+  <!-- NEWSLETTER -->
+  <section class="post-cta" id="newsletter">
+    <div class="container--center">
+      <p class="post-cta__title">Stay in the loop</p>
+      <p class="post-cta__sub">Get notified of new agents and articles.</p>
+      <div class="nl-center">
+        <form class="nl-form nl-form--light" action="#" method="post" data-newsletter data-source="resources" novalidate>
+          <label class="sr-only" for="resources-email">Email address</label>
+          <input class="nl-form__input" id="resources-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Stay in the loop</button>
+          <p class="nl-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer__inner">
@@ -143,7 +160,7 @@ permalink: /resources/
         <a href="/support/">Support</a>
         <a href="/privacy/">Privacy</a>
         <a href="/terms/">Terms</a>
-        <a href="https://booking.akiflow.com/veronica-es-new" target="_blank" rel="noopener">Schedule a call</a>
+        <a href="#newsletter">Newsletter</a>
         <a href="https://eldur.studio" target="_blank" rel="noopener">eldur.studio</a>
         <a href="mailto:info@eldur.studio" class="footer__contact">
           <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
