@@ -99,7 +99,7 @@ We have two comparison tables ("what usually happens" against "what it costs"). 
 The result was a list of eight anonymous sentences. You could not tell which line was the problem and which was the consequence. The information was all there and the meaning was gone.
 
 
-![The same comparison table on a phone, before and after the fix](/resources/images/blog/dogfooding-watchtower-eldur-studio-site/img-1.webp)
+![The same comparison table on a phone, before and after the fix](https://raw.githubusercontent.com/UberVero/ES2website/main/resources/images/watchtower-mobile-before-after.png)
 
 
 Fixing it took one CSS rule per table: hide the orphaned headers on small screens, make the problem line dark and semibold, leave the consequence muted underneath. Each row now reads as one thought. The revised layout was shorter and easier to read.
