@@ -48,7 +48,7 @@ test('homepage facts, structured answers, image, and keyboard controls agree', a
   await expect(page.locator('#packages, #for, .hero .eyebrow')).toHaveCount(0);
   await expect(page.locator('#process .section__lead')).toContainText('Scoped to your business. Priced at a fixed fee.');
   await expect(page.locator('#process')).toContainText('We agree on the scope and price before the build starts.');
-  await expect(page.getByRole('link', { name: 'Explore agents', exact: true })).toHaveAttribute('href', '#watchtower');
+  await expect(page.locator('.hero form[data-newsletter] button[type="submit"]')).toHaveText('Stay in the loop');
   const anchors = await page.locator('a[href^="#"]').evaluateAll((links) => links.map((link) => link.getAttribute('href')).filter((href) => href.length > 1 && !document.getElementById(href.slice(1))));
   expect(anchors).toEqual([]);
   const schemas = (await page.locator('script[type="application/ld+json"]').allTextContents()).map(JSON.parse);
@@ -101,7 +101,7 @@ test('product, booking, email, and social actions retain destinations and single
   await externalClick(page.locator('#watchtower .card--buy a[data-install-agent]'), 'https://webflow.eldur.studio/subscribe');
   await externalClick(page.locator('#watchtower .card--buy .btn--outline-dark'), 'https://webflow.eldur.studio/#audit-form');
   await externalClick(page.locator('#watchtower .card--try a[data-install-agent]'), 'https://chatgpt.com/plugins/plugins_6a8f237c51488191a3bb6c3accefc4b5');
-  await externalClick(page.locator('.hero .btn--primary'), 'https://booking.akiflow.com/veronica-es-new');
+  await externalClick(page.locator('#process .btn--primary'), 'https://booking.akiflow.com/veronica-es-new');
   await externalClick(page.locator('#about a').filter({ hasText: 'LinkedIn' }), 'https://www.linkedin.com/in/veronicapicciafuoco');
   await externalClick(page.locator('#about a').filter({ hasText: 'X / Twitter' }), 'https://twitter.com/UberVero');
 
@@ -123,8 +123,10 @@ test('product, booking, email, and social actions retain destinations and single
   ]));
 });
 
-test('every booking link records one click across homepage, resources, posts, and case studies', async ({ page }) => {
-  for (const path of paths.filter((path) => path !== '/styleguide/')) {
+test('every booking link records one click on the homepage and case studies', async ({ page }) => {
+  // Schedule a call is kept for custom agent work only: the homepage's
+  // Custom Agents section and FAQ, and each case study.
+  for (const path of ['/', '/results/people-enrichment-agent/', '/results/scalapay-webflow-directory-headless-cms/']) {
     await page.goto(path, { waitUntil: 'networkidle' });
     const counts = await page.locator('a[href="https://booking.akiflow.com/veronica-es-new"]').evaluateAll((links) => links.map((link) => {
       const before = window.__releaseEvents.filter((event) => event.name === 'schedule-call').length;
@@ -154,5 +156,40 @@ test('product facts and links remain available without JavaScript', async ({ bro
     await expect(page.locator('#watchtower .card--try a')).toHaveAttribute('href', 'https://chatgpt.com/plugins/plugins_6a8f237c51488191a3bb6c3accefc4b5');
   } finally {
     await context.close();
+  }
+});
+
+test('newsletter forms appear site-wide and post the email to Loops', async ({ page }) => {
+  for (const path of ['/', '/resources/', '/resources/no-code-to-ai-first-operators-marketing-model/']) {
+    await page.goto(path, { waitUntil: 'networkidle' });
+    await expect(page.locator('#newsletter form[data-newsletter]'), path).toHaveCount(1);
+  }
+  for (const path of ['/results/', '/results/people-enrichment-agent/']) {
+    await page.goto(path, { waitUntil: 'networkidle' });
+    await expect(page.locator('.nav .btn--nav'), path).toHaveAttribute('href', '/#newsletter');
+  }
+
+  let posted = null;
+  await page.route('https://app.loops.so/**', (route) => {
+    posted = route.request().postData();
+    return route.fulfill({ status: 200, contentType: 'application/json', body: '{"success":true}' });
+  });
+  await page.goto('/', { waitUntil: 'networkidle' });
+  const form = page.locator('.hero form[data-newsletter]');
+  await form.locator('input[type="email"]').fill('not-an-email');
+  await form.locator('button[type="submit"]').click();
+  await expect(form.locator('.nl-status')).toContainText('valid email');
+
+  await form.locator('input[type="email"]').fill('reader@example.com');
+  await form.locator('button[type="submit"]').click();
+  const endpoint = await page.evaluate(() => window.ELDUR_NEWSLETTER_ENDPOINT);
+  if (endpoint) {
+    await expect(form.locator('.nl-status')).toContainText('You’re in');
+    expect(posted).toContain('email=reader%40example.com');
+    expect(posted).toContain('source=home-hero');
+    await expect.poll(() => page.evaluate(() => window.__releaseEvents.filter((e) => e.name === 'newsletter-signup').length)).toBe(1);
+  } else {
+    await expect(form.locator('.nl-status')).toContainText('Signups open soon');
+    expect(posted).toBeNull();
   }
 });
